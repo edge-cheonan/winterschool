@@ -169,18 +169,28 @@ h2 em{font-style:normal;color:var(--blue)}
 .wcw.m .wc b{font-size:clamp(9.5px,2.2vw,13px);letter-spacing:-.06em}
 .wcw.m .wc span{font-size:clamp(9px,2vw,12px)}
 .wh{display:none;margin:0 0 8px;text-align:center;font-size:12.5px;color:var(--mute)}
-@media(max-width:700px){
- .wh{display:block}
- .wtw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line)}
- .wt{min-width:640px;border:0}
- .wt thead th:first-child,.wt tbody th.tm{position:sticky;left:0;z-index:2}
- .wt tr.ml td{position:sticky;left:0}
-}
 .wc b{display:block;font-size:clamp(10.5px,2.9vw,14.5px);font-weight:800;letter-spacing:-.05em}
 .wc span{display:block;margin-top:2px;font-size:clamp(10px,2.7vw,13px);font-weight:600;letter-spacing:-.04em}
 .wc.cl{background:#f1f2f6;color:#6b7385}
 .wc.cl b{font-weight:600}
 .wc.cl span{font-weight:500}
+/* 휴대폰: 옆으로 밀지 않고 일주일 전체가 한 화면에 들어오게 */
+@media(max-width:700px){
+ #weekly>.w{padding-left:6px;padding-right:6px}
+ .wh{display:none}
+ .wt{--u:26px}
+ .wt thead th{font-size:13px;padding:8px 0}
+ .wt thead th:first-child{width:34px;font-size:10px}
+ .wt tbody th.tm{font-size:11px;padding:4px 0;letter-spacing:-.05em;word-break:keep-all}
+ .wt tbody th.tm small{font-size:9px;white-space:normal;line-height:1.25;letter-spacing:-.03em}
+ .wt td{padding:1px}
+ .wt td.em{font-size:10px;font-weight:500;padding:3px 0;line-height:1.3;word-break:keep-all}
+ .wt tr.ml td{font-size:11px;padding:4px 0}
+ .wcw{flex-direction:column;gap:1px}
+ .wc,.wt tr.s .wc{padding:5px 0;border-radius:3px;line-height:1.22;overflow-wrap:anywhere}
+ .wc b,.wcw.m .wc b{font-size:clamp(10px,2.9vw,12px);letter-spacing:-.08em}
+ .wc span,.wcw.m .wc span{font-size:clamp(9px,2.5vw,10.5px);margin-top:1px;letter-spacing:-.07em}
+}
 .wn{margin-top:14px;text-align:center;font-size:clamp(12.5px,3.4vw,14.5px);color:var(--mute);line-height:1.7}
 .wn b{color:var(--ink)}
 /* 우측 빠른 메뉴 (차콜 막대 · 항목 구분선) */
